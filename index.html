@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gym Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="center-content">
+      <div class="container">
+        <header>
+          <h1>🏋️ Gym Attendance Tracker</h1>
+        </header>
+
+        <main>
+          <!-- Button to mark attendance -->
+          <button id="markAttendanceBtn">✔️ Mark Attendance for Today</button>
+
+          <!-- Button to reset attendance -->
+          <button id="resetAttendanceBtn">🔄 Reset Attendance</button>
+
+          <!-- Display total attendance count -->
+          <div class="total-days-container">
+            
+            <h2>Total Days Trained</h2>
+            <p id="totalDays" class="total-days">0</p>
+          </div>
+
+          <!-- History of attendance -->
+          <h2>Attendance History</h2>
+          <ul id="attendanceHistory" class="attendance-history"></ul>
+        </main>
+
+        <footer>
+          <p>Stay motivated and keep training! 💪</p>
+        </footer>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
